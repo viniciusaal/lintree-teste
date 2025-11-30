@@ -1,0 +1,61 @@
+body{
+    font-family: "Gabarito", sans-serif;
+    background-color: #ddfeda;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.franz img{
+    width: 100px;
+    border-radius: 100%;
+}
+.container{
+    width: 334px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 40px 0;
+}
+
+
+header h1{
+font-size: 20px;
+font-weight: 600;
+}
+header .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.links a{
+    font-weight: 600;
+    text-decoration: none;
+    color: #000;
+    text-align: center;
+    border: 2px solid #000;
+    border-radius: 40px;
+    padding: 10px;
+    background-color: #BBFFE4;
+    -webkit-box-shadow: 6px 6px 0px 1px #000000; 
+    box-shadow: 8px 8px 0px 1px #000000;
+}
+
+    footer{
+        text-align: center;
+        padding: 80px 0;
+    }
+
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+    }
